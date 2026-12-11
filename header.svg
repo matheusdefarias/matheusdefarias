@@ -59,7 +59,7 @@
   <text x="918" y="27" text-anchor="end" fill="#bac9e7" font-size="13">github.com/matheusdefarias</text>
 
   <text x="39" y="122" fill="#f1f5ff" font-size="59" font-weight="700" letter-spacing="-2">Matheus Santos</text>
-  <text x="42" y="162" fill="#d7e2f9" font-size="21">Senior Data Scientist | AI Engineer | Computer Vision Engineer</text>
+  <text x="42" y="162" fill="#d7e2f9" font-size="21">Senior Data Scientist &amp; AI Engineer</text>
   <rect x="42" y="184" width="27" height="2" rx="1" fill="url(#signal)"/>
   <text class="topic" x="42" y="217" fill="#92e6ff" font-size="19">Generative AI · LLMs · RAG</text>
   <text class="topic second" x="42" y="217" fill="#a8dcff" font-size="19">AI Engineering · AI Agents</text>
