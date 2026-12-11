@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title desc">
   <title id="title">Matheus Santos</title>
-  <desc id="desc">Senior Data Scientist and Computer Vision Engineer. Focus areas: computer vision, deep learning and generative AI.</desc>
+  <desc id="desc">Senior Data Scientist and Computer Vision Engineer. Focus areas: generative AI, LLMs, RAG, AI engineering, AI agents, computer vision, and deep learning.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#101626"/>
@@ -61,9 +61,9 @@
   <text x="39" y="122" fill="#f1f5ff" font-size="59" font-weight="700" letter-spacing="-2">Matheus Santos</text>
   <text x="42" y="162" fill="#d7e2f9" font-size="21">Senior Data Scientist &amp; Computer Vision Engineer</text>
   <rect x="42" y="184" width="27" height="2" rx="1" fill="url(#signal)"/>
-  <text class="topic" x="42" y="217" fill="#92e6ff" font-size="19">Computer vision</text>
-  <text class="topic second" x="42" y="217" fill="#a8dcff" font-size="19">Machine learning &amp; deep learning</text>
-  <text class="topic third" x="42" y="217" fill="#c4b8ff" font-size="19">Generative AI · LLMs · RAG</text>
+  <text class="topic" x="42" y="217" fill="#92e6ff" font-size="19">Generative AI · LLMs · RAG</text>
+  <text class="topic second" x="42" y="217" fill="#a8dcff" font-size="19">AI Engineering · AI Agents</text>
+  <text class="topic third" x="42" y="217" fill="#c4b8ff" font-size="19">Computer Vision · Deep Learning</text>
 
   <g fill="none">
     <rect x="676.5" y="61.5" width="223" height="155" rx="10" fill="#12182d" stroke="#6874aa"/>
@@ -84,6 +84,5 @@
     </g>
   </g>
 
-  <text x="42" y="262" fill="#bac9e7" font-size="15">Compass UOL</text>
   <text x="918" y="262" text-anchor="end" fill="#bac9e7" font-size="15">Recife, Brazil</text>
 </svg>
