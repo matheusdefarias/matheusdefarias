@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Matheus Santos</title>
+  <desc id="desc">Senior Data Scientist and Computer Vision Engineer. Focus areas: computer vision, deep learning and generative AI.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101626"/>
+      <stop offset="1" stop-color="#17172f"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#354461"/>
+      <stop offset="1" stop-color="#685ab1"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="1" y2="0">
+      <stop stop-color="#92e6ff"/>
+      <stop offset="1" stop-color="#bca8ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7362d9" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#7362d9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#9aafe1" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="278" rx="22"/></clipPath>
+    <clipPath id="vision"><rect x="676" y="61" width="224" height="156" rx="10"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .topic { animation: topic 12s linear infinite; }
+    .second, .third { opacity: 0; }
+    .second { animation-delay: -8s; }
+    .third { animation-delay: -4s; }
+    @keyframes topic {
+      0%, 25% { opacity: 1; transform: translateY(0); }
+      33%, 92% { opacity: 0; transform: translateY(-5px); }
+      93% { opacity: 0; transform: translateY(5px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .scan { animation: scan 4s ease-in-out infinite alternate; }
+    @keyframes scan { from { transform: translateY(-33px); opacity: .38; } to { transform: translateY(44px); opacity: .9; } }
+    .beacon { animation: beacon 3s ease-in-out infinite; }
+    @keyframes beacon { 50% { opacity: .36; } }
+    @media (prefers-reduced-motion: reduce) {
+      .topic, .scan, .beacon { animation: none; }
+      .second, .third { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="280" fill="url(#background)"/>
+    <ellipse cx="793" cy="120" rx="239" ry="214" fill="url(#glow)"/>
+    <path d="M0 43H960M0 237H960" stroke="#a5b5e8" stroke-opacity=".1"/>
+    <rect x="640" y="44" width="320" height="192" fill="url(#grid)" opacity=".5"/>
+  </g>
+  <rect x="1" y="1" width="958" height="278" rx="22" fill="none" stroke="url(#edge)"/>
+
+  <circle class="beacon" cx="42" cy="22" r="3.5" fill="#91e4ff"/>
+  <text x="56" y="27" fill="#bac9e7" font-size="13" letter-spacing="1.7">PROFILE</text>
+  <text x="918" y="27" text-anchor="end" fill="#bac9e7" font-size="13">github.com/matheusdefarias</text>
+
+  <text x="39" y="122" fill="#f1f5ff" font-size="59" font-weight="700" letter-spacing="-2">Matheus Santos</text>
+  <text x="42" y="162" fill="#d7e2f9" font-size="21">Senior Data Scientist &amp; Computer Vision Engineer</text>
+  <rect x="42" y="184" width="27" height="2" rx="1" fill="url(#signal)"/>
+  <text class="topic" x="42" y="217" fill="#92e6ff" font-size="19">Computer vision</text>
+  <text class="topic second" x="42" y="217" fill="#a8dcff" font-size="19">Machine learning &amp; deep learning</text>
+  <text class="topic third" x="42" y="217" fill="#c4b8ff" font-size="19">Generative AI · LLMs · RAG</text>
+
+  <g fill="none">
+    <rect x="676.5" y="61.5" width="223" height="155" rx="10" fill="#12182d" stroke="#6874aa"/>
+    <g clip-path="url(#vision)">
+      <rect x="677" y="62" width="222" height="154" fill="url(#grid)"/>
+      <path d="M719 168 753 110 789 126 827 100 859 157 811 182 766 171Z M753 110 766 171 789 126 811 182 827 100 M719 168 789 126 859 157" stroke="#8c9ee8" stroke-opacity=".5"/>
+      <path d="M710 112V97H726 M851 97H868V112 M868 166V181H851 M726 181H710V166" stroke="#9adfff" stroke-width="2"/>
+      <path class="scan" d="M677 140H900" stroke="#94eaff" stroke-width="1.5" opacity=".65"/>
+    </g>
+    <g fill="#c7b8ff">
+      <circle cx="719" cy="168" r="3"/>
+      <circle cx="753" cy="110" r="3"/>
+      <circle cx="789" cy="126" r="4"/>
+      <circle cx="827" cy="100" r="3"/>
+      <circle cx="859" cy="157" r="3"/>
+      <circle cx="811" cy="182" r="3"/>
+      <circle cx="766" cy="171" r="3"/>
+    </g>
+  </g>
+
+  <text x="42" y="262" fill="#bac9e7" font-size="15">Compass UOL</text>
+  <text x="918" y="262" text-anchor="end" fill="#bac9e7" font-size="15">Recife, Brazil</text>
+</svg>
