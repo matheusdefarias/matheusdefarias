@@ -2,13 +2,10 @@
 
 ## About
 
-I’m a Senior Data Scientist with nine years of professional experience, specializing in generative AI and computer vision. My AI engineering work includes building large language model (LLM) applications with retrieval-augmented generation (RAG), GraphRAG, and AI agents.
+Professional with 9 years of experience, specializing in Computational Intelligence and the development of solutions involving Machine Learning and Deep Learning. I work on the implementation of AI model pipelines covering everything from data acquisition and pre-processing to model training and 
+performance evaluation. I have practical experience in Computer Vision, Natural Language Processing (NLP), and Generative AI, including Large Language Models (LLMs), model quantization and fine-tuning, Retrieval-Augmented Generation (RAG), GraphRAG, LangChain, LangGraph, agent development and vector databases for information storage and retrieval. Furthermore, I am experienced in evaluating LLMs using both quantitative and qualitative metrics, ensuring the quality and relevance of the generated responses. Ethical, collaborative, and resilient, I am committed to delivering innovative, high-impact solutions with technical excellence and creativity.
 
-My work with LLMs draws on how transformers use token embeddings and self-attention to model context. I fine-tune and quantize models and use quantitative metrics and qualitative review to evaluate retrieval quality and generated responses.
-
-In computer vision, I build machine learning and deep learning pipelines from data acquisition and preprocessing through training and evaluation, with experience in image classification, object detection, and segmentation.
-
-I hold a bachelor’s degree in Computer Engineering from the Federal University of Pernambuco (CIn/UFPE) and am pursuing a specialization in Deep Learning there. I also studied for a year at Southern Illinois University Carbondale through Brazil’s Science Without Borders program.
+I hold a Bachelor’s degree in Computer Engineering from the Federal University of Pernambuco (UFPE), where I studied at the Center for Informatics (CIn) and built a solid academic foundation in Digital Image Processing, Machine Learning, Deep Learning, and Computer Vision. I also completed a one-year academic exchange at Southern Illinois University at Carbondale through the "Science without Borders" (Ciência sem Fronteiras) program. Currently, I am pursuing a specialization in Deep Learning at CIn-UFPE.
 
 [LinkedIn](https://www.linkedin.com/in/matheusdefariascs/)
 
