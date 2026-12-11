@@ -1,4 +1,4 @@
-![Matheus Santos · Senior Data Scientist & Computer Vision Engineer](./header.svg?v=ad6a902)
+![Matheus Santos · Senior Data Scientist & Computer Vision Engineer](https://raw.githubusercontent.com/matheusdefarias/matheusdefarias/ad6a902b43643a9be671fad5d2f0c1edc1285c69/header.svg)
 
 ## About
 
